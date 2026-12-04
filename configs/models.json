@@ -1,0 +1,14 @@
+{
+  "lower_bound": {
+    "id": "Qwen/Qwen3.5-2B",
+    "purpose": "lower-bound reproducibility condition",
+    "load_in_4bit": false
+  },
+  "main_experiment": {
+    "id": "Qwen/Qwen3.5-4B",
+    "purpose": "primary Model Process condition",
+    "load_in_4bit": true,
+    "quantization": "bitsandbytes NF4 with double quantization",
+    "adapter": "rank-8 QLoRA"
+  }
+}

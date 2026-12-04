@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "tag": "runtime-v0.1",
+  "commit": "e40193b837252ad39ba9699402ccaeb71520a8d1",
+  "sources": {
+    "src/model_process/__init__.py": "ea1ed129d46db8525bbc193848e3cbc3cc080607f642f746fe0fedbf91d9c235",
+    "src/model_process/records.py": "ea3e2c8127b9dd2e0546ca1a43868ab6cd33ff3b7d4ddbb0325faff480d40f73",
+    "src/model_process/runtime.py": "996f8de843dfed0e1e9923a1863cad55f561c5ece9c67f37f554cd3ebffca562",
+    "src/model_process/store.py": "199892cb89b00b4e53d996e37bd90d7d772e67e5f609bdb69a19d3d9e05a3d0d",
+    "src/model_process/neural.py": "c96a2b212d6676224904e4aa52430dbdce14a738564111af439d6d73a6158cdd",
+    "src/model_process/verifier.py": "cb1c96a9693cf3bf76f2def093717f9948fa416dff5f941c737659b881e4bc2b"
+  },
+  "policy": "No runtime feature expansion; changes only for preregistered experiments or demonstrated correctness defects. Never move this tag."
+}

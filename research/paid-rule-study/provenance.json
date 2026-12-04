@@ -1,0 +1,12 @@
+{
+  "archive": "paid-rule-study-evidence.tar.gz",
+  "archive_bytes": 7810480,
+  "archive_regular_files": 3463,
+  "archive_sha256": "49616141e03f161df64829717ebb1af5cc9fc06fe2d1bfd8d4eeb82f597dc0a2",
+  "branches": 24,
+  "independent_histories": 3,
+  "independent_sha256": "f208ad46a026a1384b902a92fc7fe1a634bbcb06c5ed8b5e062c6773dca820a3",
+  "learning_cycles_per_history": 100,
+  "registered_scores_sha256": "a0afdfad09d77c4002d359af2eddb2de666225c097b8079295fe0a991ec75c4d",
+  "registered_worktree": "9c8c16c6191f3ba6240bbb2f8f4193feb25d6d3f"
+}

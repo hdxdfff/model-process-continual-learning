@@ -1,0 +1,16 @@
+{
+  "schema": "targeted-table-confirmatory-v1",
+  "history_seeds": [96401, 96402, 96403, 96404, 96405, 96406, 96407, 96408, 96409, 96410, 96411, 96412],
+  "history_tasks": 100,
+  "protocols": ["renamed-records", "column-arrays"],
+  "domains": ["table", "dsl"],
+  "queries_per_domain_and_protocol": 16,
+  "support_sizes": [],
+  "maximum_prompt_tokens": 1024,
+  "extra_inference_reservations_per_arm": 2,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 964013,
+  "confidence": 0.95,
+  "minimum_gain_pp": 5.0,
+  "maximum_retention_loss_pp": 3.0
+}

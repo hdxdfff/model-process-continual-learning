@@ -1,0 +1,17 @@
+{
+  "schema": "mechanism-independent-audit-v1",
+  "history_seeds": [53001, 53002, 53003, 53004, 53005, 53006, 53007, 53008, 53009, 53010, 53011, 53012],
+  "history_tasks": 100,
+  "training_conditions": ["native-label", "canonical-value"],
+  "protocols": ["records-tsv", "wire-arrays"],
+  "domains": ["dsl", "table"],
+  "per_value": 2,
+  "queries_per_domain_and_protocol": 16,
+  "maximum_prompt_tokens": 1024,
+  "extra_inference_reservations_per_arm": 2,
+  "support_sizes": [0, 2, 4],
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 53121987,
+  "confidence": 0.95,
+  "minimum_gain_pp": 5.0
+}

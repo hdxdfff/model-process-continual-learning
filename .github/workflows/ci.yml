@@ -1,0 +1,22 @@
+name: CPU checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - run: python scripts/run_cpu_smoke.py
+      - run: python -m unittest discover -s tests -p 'test_model_process_runtime.py' -v
+      - run: python -m unittest discover -s tests -p 'test_stream_ledger.py' -v
+      - run: python -m scripts.run_autonomy_dual_project program --seeds examples/dual-project-seeds.txt --output work/dual-project

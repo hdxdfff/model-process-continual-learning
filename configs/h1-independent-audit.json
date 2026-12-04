@@ -1,0 +1,19 @@
+{
+  "schema": "h1-independent-audit-v1",
+  "development_commit": "fec6efe07cf9640b126c553c99b733d651ca87fc",
+  "history_seeds": [41001, 41002, 41003, 41004, 41005, 41006, 41007, 41008, 41009, 41010, 41011, 41012],
+  "history_tasks_per_stream": 100,
+  "history_condition": "lora-replay",
+  "protocols": ["keyed-lines", "object-schema"],
+  "domains": ["dsl", "table"],
+  "queries_per_domain_and_protocol": 12,
+  "support_sizes": [0, 1, 2, 4, 8, 16],
+  "primary_support_size": 4,
+  "maximum_prompt_tokens": 1024,
+  "secondary_factored_support_size": 4,
+  "extra_inference_reservations_per_arm": 2,
+  "minimum_effect": 0.05,
+  "confidence_level": 0.95,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 26011221
+}

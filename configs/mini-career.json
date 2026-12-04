@@ -1,0 +1,12 @@
+{
+  "seed": 20260917,
+  "projects": 4,
+  "tasks_per_project": 15,
+  "train_projects": ["project-00", "project-01", "project-02"],
+  "held_out_project": "project-03",
+  "rules": ["lifecycle", "concurrency", "cache", "compatibility", "ownership", "transaction"],
+  "surface_vocabularies": ["python-service", "typescript-client", "java-worker", "go-daemon"],
+  "closed_brain": true,
+  "external_memory_budget_bytes": 1048576,
+  "private_state_budgets_bytes": [1048576, 10485760]
+}
