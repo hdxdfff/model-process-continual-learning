@@ -49,7 +49,10 @@ def main():
     expected = store.put(backend.snapshot()["adapters.safetensors"])
     answer = process.infer("task")
     process.hibernate()
-    child = subprocess.run([sys.executable, __file__, "--store", str(args.store.resolve()),
+    interpreter = [sys.executable, "-B"]
+    if sys.flags.no_site:
+        interpreter.append("-S")
+    child = subprocess.run([*interpreter, __file__, "--store", str(args.store.resolve()),
                             "--resume-check"], capture_output=True, text=True, timeout=180, check=True)
     restored = json.loads(child.stdout)
     if restored != {"adapter_hash": expected, "answer": answer}:
